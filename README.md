@@ -1,8 +1,6 @@
 # Sales-Performance-Business-Insights-Analysis
 End-to-end sales analytics project using Excel, MySQL, and Power BI to uncover business insights and revenue trends.
 
-# Sales Performance & Business Insights Analysis
-
 ## Project Overview
 This is an end-to-end Data Analytics project focused on analysing sales data to identify revenue trends, product performance, regional performance, and business opportunities.
 
