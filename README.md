@@ -60,3 +60,14 @@ The project demonstrates an end-to-end analytical workflow, from raw data prepar
 
 ## Skills Demonstrated
 Excel | SQL | MySQL Workbench | Power Query | Power BI | DAX | Data Cleaning | Data Visualization | Business Analysis | Exploratory Data Analysis
+
+## Dashboard Preview
+
+Excel Sales Dashboard
+<img width="1304" height="690" alt="Excel Dashboard " src="https://github.com/user-attachments/assets/db3e454a-1fef-419a-87ac-103229a9cc3d" />
+
+
+
+Power BI Sales Dashboard
+<img width="1525" height="736" alt="Screenshot 2026-12-12 144623" src="https://github.com/user-attachments/assets/971028e2-9bc9-4adf-974b-9e4ae709db64" />
+
